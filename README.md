@@ -59,9 +59,20 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+![alt text](<Screenshot 2026-03-12 113946.png>)
 
-### Name: 
-### Register Number:
+<br>
+![alt text](<Screenshot 2026-03-15 100923.png>)
+<br>
+![alt text](<Screenshot 2026-03-15 101521.png>)
+<br>
+![alt text](<Screenshot 2026-03-15 102936.png>)
+<br>
+![alt text](image.png)
+
+### Name: PIRUTHIVIRAJ G
+
+### Register Number:212225040299
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
