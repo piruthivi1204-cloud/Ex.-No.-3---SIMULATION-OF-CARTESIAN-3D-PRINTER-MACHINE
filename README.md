@@ -60,14 +60,12 @@
 
 ## Output:
 ![alt text](<Screenshot 2026-03-12 113946.png>)
-
-<br>
 ![alt text](<Screenshot 2026-03-15 100923.png>)
-<br>
+
 ![alt text](<Screenshot 2026-03-15 101521.png>)
-<br>
+
 ![alt text](<Screenshot 2026-03-15 102936.png>)
-<br>
+
 ![alt text](image.png)
 
 ### Name: PIRUTHIVIRAJ G
