@@ -68,9 +68,9 @@
 
 ![alt text](image.png)
 
-### Name: PIRUTHIVIRAJ G
+### Name: PON SARAVANA PANDIAN B
 
-### Register Number:212225040299
+### Register Number:212225230207
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
